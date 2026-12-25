@@ -25,6 +25,8 @@
 
 <!-- CSS -->
 {{ $mainCSS := resources.Get "css/main.css" }}
+{{- /* 테마 CSS 첫 줄의 Google Fonts 불러오기를 빼고 사용. 영문 글꼴은 custom.css에서 사이트 안의 파일로 불러옴 */ -}}
+{{ with $mainCSS }}{{ $mainCSS = replaceRE `@import url\('https://fonts\.googleapis\.com[^)]*'\);` "" .Content | resources.FromString "css/main.css" }}{{ end }}
 {{ $animCSS := resources.Get "css/animations.css" }}
 {{ if $mainCSS }}<link rel="stylesheet" href="{{ $mainCSS.RelPermalink }}">{{ end }}
 {{ if $animCSS }}<link rel="stylesheet" href="{{ $animCSS.RelPermalink }}">{{ end }}
