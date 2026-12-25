@@ -113,6 +113,7 @@
   period: "2026년 1학기"
   status: "완료"
   context: "한 턴에 두 돌을 두는 육목 규칙에 맞춘 대전 AI를 Python으로 구현"
+  tags: ["Python", "휴리스틱 탐색", "게임 AI"]
   bullets: []
   details:
     - heading: "내용"
