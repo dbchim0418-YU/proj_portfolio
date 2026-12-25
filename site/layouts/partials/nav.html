@@ -19,6 +19,13 @@
       </a>
     </nav>
 
+    <!-- 언어 전환: 다른 언어의 첫 화면으로 이동 (한국어 ↔ English) -->
+    {{- range site.Home.AllTranslations }}
+    {{- if ne .Language.Lang site.Language.Lang }}
+    <a href="{{ .RelPermalink }}" class="lang-switch" hreflang="{{ .Language.Locale }}" lang="{{ .Language.Locale }}" aria-label="{{ .Language.Label }}">{{ upper .Language.Lang }}</a>
+    {{- end }}
+    {{- end }}
+
     <!-- 다크 모드 전환 버튼: 데스크톱, 모바일 모두 표시. 동작은 assets/js/theme.js -->
     <button type="button" class="theme-toggle" id="theme-toggle" aria-label="{{ T "theme_to_dark" }}" aria-pressed="false" data-label-dark="{{ T "theme_to_dark" }}" data-label-light="{{ T "theme_to_light" }}">
       <svg class="icon-md theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>

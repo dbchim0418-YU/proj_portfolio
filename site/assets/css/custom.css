@@ -302,3 +302,25 @@ footer a:focus-visible,
 .lightbox-close:hover {
   background: hsl(var(--muted));
 }
+
+/* 언어 전환 링크 (KO, EN): 다크 모드 버튼과 같은 크기의 둥근 버튼 */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.5rem;
+  height: 2.5rem;
+  padding: 0 0.625rem;
+  border-radius: 9999px;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+.lang-switch:hover {
+  background: hsl(var(--muted));
+  border-color: hsl(var(--primary) / 0.5);
+}
