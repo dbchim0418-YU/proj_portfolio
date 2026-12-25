@@ -32,6 +32,23 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="{{ .Permalink }}">
 
+{{- /* 검색 엔진이 사이트 주인을 이해하도록 사람 정보(구조화 데이터)를 첫 화면에만 표시. 이메일, 위치는 넣지 않음 */}}
+{{- if .IsHome }}
+{{- $person := dict
+  "@context" "https://schema.org"
+  "@type" "Person"
+  "name" .Site.Params.firstName
+  "url" .Site.BaseURL
+  "image" (.Site.Params.ogImage | absURL)
+  "jobTitle" "학부연구생"
+  "description" .Site.Params.description
+  "knowsAbout" (slice "5G NR" "MAC 스케줄링" "무선 네트워크" "ns-3" "AWS")
+  "alumniOf" (dict "@type" "CollegeOrUniversity" "name" "전북대학교")
+  "sameAs" (slice .Site.Params.github)
+}}
+<script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+{{- end }}
+
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ .Site.Title }}">
