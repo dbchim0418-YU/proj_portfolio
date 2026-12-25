@@ -26,7 +26,13 @@ It is available in Korean (default) and English (`/en/`), with dark mode, a down
 | --- | --- |
 | ![다크 모드 데스크톱 1440px 첫 화면](docs/screenshots/desktop-1440-dark.png) | ![다크 모드 모바일 390px 첫 화면](docs/screenshots/mobile-390-dark.png) |
 
-다크 모드 화면은 2026-12-26 KST, 같은 사이트를 빌드해 Chromium에서 기기 설정을 '어둡게'로 두고 캡처했습니다. 동작 확인 결과는 [docs/VERIFICATION.md](docs/VERIFICATION.md)에 정리했습니다.
+다크 모드 화면은 2026-12-26 KST, 같은 사이트를 빌드해 Chromium에서 기기 설정을 '어둡게'로 두고 캡처했습니다.
+
+| 영어 버전 데스크톱 | 영어 버전 모바일 |
+| --- | --- |
+| ![영어 버전 데스크톱 1440px 첫 화면](docs/screenshots/desktop-1440-en.png) | ![영어 버전 모바일 390px 첫 화면](docs/screenshots/mobile-390-en.png) |
+
+영어 버전 화면도 같은 날 같은 방법(Chromium)으로 캡처했습니다. 동작 확인 결과는 [docs/VERIFICATION.md](docs/VERIFICATION.md)에 정리했습니다.
 
 ## 사용 도구와 버전
 
