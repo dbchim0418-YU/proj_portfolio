@@ -40,7 +40,7 @@
     mobileMenu.classList.add('open');
     mobileBackdrop.classList.add('open');
     hamburgerBtn.setAttribute('aria-expanded', 'true');
-    hamburgerBtn.setAttribute('aria-label', '메뉴 닫기');
+    hamburgerBtn.setAttribute('aria-label', hamburgerBtn.getAttribute('data-label-close') || '메뉴 닫기');
     hamburgerBtn.querySelector('svg:first-child').style.display = 'none';
     hamburgerBtn.querySelector('svg:last-child').style.display = 'block';
     document.body.style.overflow = 'hidden';
@@ -50,7 +50,7 @@
     mobileMenu.classList.remove('open');
     mobileBackdrop.classList.remove('open');
     hamburgerBtn.setAttribute('aria-expanded', 'false');
-    hamburgerBtn.setAttribute('aria-label', '메뉴 열기');
+    hamburgerBtn.setAttribute('aria-label', hamburgerBtn.getAttribute('data-label-open') || '메뉴 열기');
     hamburgerBtn.querySelector('svg:first-child').style.display = 'block';
     hamburgerBtn.querySelector('svg:last-child').style.display = 'none';
     document.body.style.overflow = '';

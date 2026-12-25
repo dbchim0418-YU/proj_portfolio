@@ -17,7 +17,9 @@
     if (!button) return;
     var dark = theme === 'dark';
     button.setAttribute('aria-pressed', dark ? 'true' : 'false');
-    button.setAttribute('aria-label', dark ? '밝은 화면으로 전환' : '어두운 화면으로 전환');
+    button.setAttribute('aria-label', dark
+      ? (button.getAttribute('data-label-light') || '밝은 화면으로 전환')
+      : (button.getAttribute('data-label-dark') || '어두운 화면으로 전환'));
   }
 
   apply(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');

@@ -1,5 +1,5 @@
 {{- /* 첫 화면에서는 같은 페이지 앵커로 부드럽게 이동하고, 404 같은 다른 페이지에서는 첫 화면의 해당 섹션으로 이동 */ -}}
-{{- $home := cond .IsHome "" ("" | relURL) -}}
+{{- $home := cond .IsHome "" ("" | relLangURL) -}}
 <header class="navbar" id="navbar">
   <div class="container flex items-center justify-between" style="height: 100%;">
     <a href="{{ $home }}#top" class="font-display font-bold text-xl text-foreground transition-colors hover:text-primary" style="letter-spacing: 0.025em;">
@@ -9,24 +9,24 @@
     <div class="flex items-center" style="gap: 1rem;">
     <!-- Desktop Nav -->
     <nav class="hidden md:flex items-center gap-8" style="display: none;" id="desktop-nav">
-      <a href="{{ $home }}#about" class="nav-link"{{ if $.IsHome }} data-scroll="about"{{ end }}>소개</a>
-      <a href="{{ $home }}#experience" class="nav-link"{{ if $.IsHome }} data-scroll="experience"{{ end }}>연구와 프로젝트</a>
-      <a href="{{ $home }}#skills" class="nav-link"{{ if $.IsHome }} data-scroll="skills"{{ end }}>기술</a>
-      <a href="{{ $home }}#education" class="nav-link"{{ if $.IsHome }} data-scroll="education"{{ end }}>학력</a>
-      <a href="{{ $home }}#contact" class="nav-link"{{ if $.IsHome }} data-scroll="contact"{{ end }}>연락처</a>
+      <a href="{{ $home }}#about" class="nav-link"{{ if $.IsHome }} data-scroll="about"{{ end }}>{{ T "nav_about" }}</a>
+      <a href="{{ $home }}#experience" class="nav-link"{{ if $.IsHome }} data-scroll="experience"{{ end }}>{{ T "nav_experience" }}</a>
+      <a href="{{ $home }}#skills" class="nav-link"{{ if $.IsHome }} data-scroll="skills"{{ end }}>{{ T "nav_skills" }}</a>
+      <a href="{{ $home }}#education" class="nav-link"{{ if $.IsHome }} data-scroll="education"{{ end }}>{{ T "nav_education" }}</a>
+      <a href="{{ $home }}#contact" class="nav-link"{{ if $.IsHome }} data-scroll="contact"{{ end }}>{{ T "nav_contact" }}</a>
       <a href="{{ $home }}#contact" class="btn btn-primary" style="padding: 0.5rem 1.25rem; font-size: 0.875rem; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);"{{ if $.IsHome }} data-scroll="contact"{{ end }}>
-        연락하기
+        {{ T "nav_cta" }}
       </a>
     </nav>
 
     <!-- 다크 모드 전환 버튼: 데스크톱, 모바일 모두 표시. 동작은 assets/js/theme.js -->
-    <button type="button" class="theme-toggle" id="theme-toggle" aria-label="어두운 화면으로 전환" aria-pressed="false">
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-label="{{ T "theme_to_dark" }}" aria-pressed="false" data-label-dark="{{ T "theme_to_dark" }}" data-label-light="{{ T "theme_to_light" }}">
       <svg class="icon-md theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
       <svg class="icon-md theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
     </button>
 
     <!-- Hamburger Button -->
-    <button class="hamburger-btn" id="hamburger-btn" aria-label="메뉴 열기" aria-expanded="false" style="display: none; padding: 0.5rem; border-radius: 0.375rem; border: none; background: none; color: hsl(var(--foreground)); cursor: pointer;">
+    <button class="hamburger-btn" id="hamburger-btn" aria-label="{{ T "menu_open" }}" aria-expanded="false" data-label-open="{{ T "menu_open" }}" data-label-close="{{ T "menu_close" }}" style="display: none; padding: 0.5rem; border-radius: 0.375rem; border: none; background: none; color: hsl(var(--foreground)); cursor: pointer;">
       <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <line x1="3" y1="6" x2="21" y2="6"></line>
         <line x1="3" y1="12" x2="21" y2="12"></line>
@@ -46,12 +46,12 @@
 
 <!-- Mobile Menu -->
 <nav class="mobile-menu" id="mobile-menu">
-  <a href="{{ $home }}#about" class="mobile-nav-link"{{ if $.IsHome }} data-scroll="about"{{ end }}>소개</a>
-  <a href="{{ $home }}#experience" class="mobile-nav-link"{{ if $.IsHome }} data-scroll="experience"{{ end }}>연구와 프로젝트</a>
-  <a href="{{ $home }}#skills" class="mobile-nav-link"{{ if $.IsHome }} data-scroll="skills"{{ end }}>기술</a>
-  <a href="{{ $home }}#education" class="mobile-nav-link"{{ if $.IsHome }} data-scroll="education"{{ end }}>학력</a>
-  <a href="{{ $home }}#contact" class="mobile-nav-link"{{ if $.IsHome }} data-scroll="contact"{{ end }}>연락처</a>
+  <a href="{{ $home }}#about" class="mobile-nav-link"{{ if $.IsHome }} data-scroll="about"{{ end }}>{{ T "nav_about" }}</a>
+  <a href="{{ $home }}#experience" class="mobile-nav-link"{{ if $.IsHome }} data-scroll="experience"{{ end }}>{{ T "nav_experience" }}</a>
+  <a href="{{ $home }}#skills" class="mobile-nav-link"{{ if $.IsHome }} data-scroll="skills"{{ end }}>{{ T "nav_skills" }}</a>
+  <a href="{{ $home }}#education" class="mobile-nav-link"{{ if $.IsHome }} data-scroll="education"{{ end }}>{{ T "nav_education" }}</a>
+  <a href="{{ $home }}#contact" class="mobile-nav-link"{{ if $.IsHome }} data-scroll="contact"{{ end }}>{{ T "nav_contact" }}</a>
   <div style="margin-top: 0.5rem; margin-bottom: 0.25rem; padding: 0 0.75rem;">
-    <a href="{{ $home }}#contact" class="btn btn-primary w-full"{{ if $.IsHome }} data-scroll="contact"{{ end }} style="font-size: 0.875rem;">연락하기</a>
+    <a href="{{ $home }}#contact" class="btn btn-primary w-full"{{ if $.IsHome }} data-scroll="contact"{{ end }} style="font-size: 0.875rem;">{{ T "nav_cta" }}</a>
   </div>
 </nav>
