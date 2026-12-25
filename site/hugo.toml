@@ -1,5 +1,6 @@
 baseURL = 'https://example.org/'
 locale = 'ko'
+defaultContentLanguage = 'ko'  # 한국어는 기존 주소(/proj_portfolio/) 그대로, 영어는 /proj_portfolio/en/
 enableRobotsTXT = true  # layouts/robots.txt로 검색 로봇 안내 파일 생성
 title = '유채민 | 무선 네트워크 포트폴리오'
 # 분류 페이지(categories, tags)와 RSS는 쓰지 않으므로 만들지 않음 (sitemap에 빈 주소가 들어가지 않게)
@@ -25,3 +26,22 @@ disableKinds = ['taxonomy', 'term', 'rss']
   [module.hugoVersion]
     extended = true
     min = "0.128.0"
+
+# 언어별 설정. 공통 값(GitHub 주소, 이미지 등)은 위 [params], 언어마다 다른 문구만 여기에 둠
+[languages]
+  [languages.ko]
+    weight = 1
+    locale = 'ko'
+    label = '한국어'
+    title = '유채민 | 무선 네트워크 포트폴리오'
+
+  [languages.en]
+    weight = 2
+    locale = 'en'
+    label = 'English'
+    title = 'Chaemin Yu | Wireless Networks Portfolio'
+    [languages.en.params]
+      firstName = "Chaemin Yu"
+      tagline = "I research radio resource scheduling for wireless networks."
+      profileImageAlt = "Avatar showing wireless links spreading from a base station to several devices"
+      description = "Portfolio of Chaemin Yu, an undergraduate researcher working on 5G MAC scheduling."
