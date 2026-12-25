@@ -232,3 +232,11 @@ footer a:focus-visible,
   font-size: 0.75rem;
   color: hsl(var(--muted-foreground));
 }
+
+/* 연구와 프로젝트 카드 본문 안의 링크(GitHub 저장소, 포스터 바로가기)가 링크로 보이도록 표시 */
+.exp-detail a {
+  color: hsl(var(--primary));
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
