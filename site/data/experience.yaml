@@ -60,6 +60,7 @@
   period: "2026년 11월 ~ 12월"
   status: "완료"
   context: "야간 응급의의 예비 판독과 다음 날 최종 판독이 다를 때 자동으로 판정하고, 환자에게 다시 연락했는지까지 추적하는 교육용 웹 PACS (Streamlit, Firebase, JCloud)"
+  tags: ["Python", "Streamlit", "Firebase", "pydicom", "JCloud", "pytest"]
   bullets: []
   details:
     - heading: "내 역할"
