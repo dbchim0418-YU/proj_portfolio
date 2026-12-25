@@ -72,6 +72,10 @@
 {{ if $mainCSS }}<link rel="stylesheet" href="{{ $mainCSS.RelPermalink }}">{{ end }}
 {{ if $animCSS }}<link rel="stylesheet" href="{{ $animCSS.RelPermalink }}">{{ end }}
 
+<!-- 한글 글꼴 Pretendard (쓰인 글자 범위만 내려받는 동적 서브셋) -->
+{{ $pretendardCSS := resources.Get "css/pretendard.css" | minify }}
+{{ if $pretendardCSS }}<link rel="stylesheet" href="{{ $pretendardCSS.RelPermalink }}">{{ end }}
+
 <!-- 사이트 전용 스타일: 한글 글꼴(Pretendard) 등 -->
 {{ $customCSS := resources.Get "css/custom.css" }}
 {{ if $customCSS }}<link rel="stylesheet" href="{{ $customCSS.RelPermalink }}">{{ end }}

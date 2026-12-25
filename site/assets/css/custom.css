@@ -1,31 +1,6 @@
 /* 사이트 전용 스타일 (테마 원본 main.css 뒤에 불러옴) */
 
-/* 한글 글꼴: Pretendard 1.3.9, KS X 1001 2,350자 경량판, SIL OFL 1.1
-   파일과 라이선스: static/fonts/pretendard/ */
-@font-face {
-  font-family: 'Pretendard';
-  font-weight: 300;
-  font-display: swap;
-  src: url('../fonts/pretendard/Pretendard-Light.subset.woff2') format('woff2');
-}
-@font-face {
-  font-family: 'Pretendard';
-  font-weight: 400;
-  font-display: swap;
-  src: url('../fonts/pretendard/Pretendard-Regular.subset.woff2') format('woff2');
-}
-@font-face {
-  font-family: 'Pretendard';
-  font-weight: 600;
-  font-display: swap;
-  src: url('../fonts/pretendard/Pretendard-SemiBold.subset.woff2') format('woff2');
-}
-@font-face {
-  font-family: 'Pretendard';
-  font-weight: 700;
-  font-display: swap;
-  src: url('../fonts/pretendard/Pretendard-Bold.subset.woff2') format('woff2');
-}
+/* 한글 글꼴 Pretendard는 pretendard.css에서 불러옴 (가변 글꼴, 쓰인 글자 범위만 내려받는 동적 서브셋) */
 
 /* 영문 본문 글꼴 Inter (가변 글꼴, 라틴 문자만). 외부 Google Fonts 대신 사이트 안에서 불러옴
    파일과 라이선스: static/fonts/inter/ */
