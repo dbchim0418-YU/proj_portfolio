@@ -74,3 +74,7 @@
 <!-- 다크 모드 색 -->
 {{ $darkCSS := resources.Get "css/dark.css" }}
 {{ if $darkCSS }}<link rel="stylesheet" href="{{ $darkCSS.RelPermalink }}">{{ end }}
+
+<!-- 인쇄할 때만 쓰는 스타일 -->
+{{ $printCSS := resources.Get "css/print.css" }}
+{{ if $printCSS }}<link rel="stylesheet" href="{{ $printCSS.RelPermalink }}" media="print">{{ end }}

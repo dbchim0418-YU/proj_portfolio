@@ -1,0 +1,62 @@
+/* 인쇄용 스타일: 브라우저에서 인쇄하거나 PDF로 저장할 때만 적용
+   - 메뉴, 다크 모드 버튼, 본문 바로가기처럼 종이에서 쓸 수 없는 부분은 숨김
+   - 다크 모드로 보고 있어도 흰 종이에 검은 글자로 인쇄
+   - 카드가 두 쪽에 걸쳐 잘리지 않게 함 */
+@media print {
+  html[data-theme] {
+    --background: 0 0% 100%;
+    --foreground: 224 71% 4%;
+    --card: 0 0% 100%;
+    --card-foreground: 224 71% 4%;
+    --card-border: 220 13% 85%;
+    --primary: 218 45% 15%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 220.9 39.3% 11%;
+    --muted: 0 0% 100%;
+    --muted-foreground: 220 9% 35%;
+    --border: 220 13% 85%;
+  }
+  .navbar,
+  .mobile-menu,
+  .mobile-backdrop,
+  .theme-toggle,
+  .skip-link,
+  .hero-bg {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  .bg-navy {
+    background: #fff !important;
+    border: 0 !important;
+  }
+  .bg-navy .text-white,
+  .bg-navy h2,
+  .bg-navy h3 {
+    color: #000 !important;
+  }
+  .bg-navy .text-white-70,
+  .bg-navy .text-white-60,
+  .bg-navy .text-white-50 {
+    color: #333 !important;
+  }
+  .fade-in,
+  .fade-in-left,
+  .fade-in-right,
+  .fade-in-none {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .card,
+  .exp-figure {
+    break-inside: avoid;
+    box-shadow: none !important;
+  }
+  .section {
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+  }
+}
