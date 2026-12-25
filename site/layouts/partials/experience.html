@@ -44,9 +44,10 @@
                   {{ end }}
 
                   {{ with $exp.tags }}
-                  <div class="exp-tags" aria-label="{{ T "tags_label" }}">
-                    {{ range . }}<span class="exp-tag">{{ . }}</span>{{ end }}
-                  </div>
+                  {{- /* 목록(ul)으로 만들어야 화면 읽기 프로그램이 '사용한 기술' 라벨과 항목 수를 읽어 줌 */}}
+                  <ul class="exp-tags" aria-label="{{ T "tags_label" }}">
+                    {{ range . }}<li class="exp-tag">{{ . }}</li>{{ end }}
+                  </ul>
                   {{ end }}
 
                   {{ with $exp.image }}
