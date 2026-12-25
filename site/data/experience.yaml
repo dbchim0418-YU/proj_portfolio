@@ -25,6 +25,32 @@
     - heading: "배운 점과 다음 계획"
       text: "기존 스케줄러를 실행하며 5G-LENA에서 패킷이 TFT(트래픽 분류 규칙)로 분류되어 베어러에 연결되고, 다시 MAC의 논리 채널(LC)로 이어지는 구조를 이해했습니다. 다중 플로우는 아직 베어러 단계까지만 구현되어, 스케줄러가 실제로 보는 LC 단위로는 플로우가 구분되지 않아 명확한 결과를 얻지 못했습니다. 다음 단계로 교수님 피드백을 반영해 TFT → 베어러 → LC까지 이어지는 다중 플로우 흐름을 완성하고, 플로우별 결과를 확인할 계획입니다."
 
+- id: "poster-jiant-week"
+  company: "BK21 대학원주간(JIANT-WEEK) 포스터 발표"
+  title: "전북대학교 BK21 사업단 학술 포스터 세션, 발표자 (1저자)"
+  period: "2026년 11월 10일"
+  status: "완료"
+  context: "Toward Flow-Aware MAC Scheduling for Next-Generation Wireless Networks: Multi-Flow QoS Evaluation for XR Services Using ns-3 5G-LENA"
+  bullets: []
+  image:
+    src: "images/poster-jiant-week.jpg"
+    alt: "JIANT-WEEK 포스터. 연구 배경, MAC 스케줄링 기초, 기존 Lyapunov 방식, 다중 플로우 기여, 처리량 실험 그래프, 결론과 향후 계획의 여섯 부분으로 구성"
+    caption: "발표 포스터 미리보기 (A0, 지도교수와 공동 표기)"
+  details:
+    - heading: "목적"
+      text: "대학원생 중심의 학술 포스터 세션에 학부연구생으로 참여해, 5G MAC 스케줄러 연구의 중간 결과를 발표하고 심사를 받았습니다."
+    - heading: "내 역할"
+      text: "연구 방향은 지도교수님과 함께 정했고, 다음 작업은 모두 직접 수행했습니다."
+      items:
+        - "XR 서비스(VR, 클라우드 게이밍)용 다중 플로우 시나리오 설계와 흐름별 5QI, GFBR 설정"
+        - "ns-3 5G-LENA 시뮬레이션 실행과 대역폭별(40~100MHz) 결과 분석"
+        - "LC 용량 분배 코드 수정 (버퍼 기반 재분배)"
+        - "포스터 제작과 현장 발표, 질의응답"
+    - heading: "문제와 해결"
+      text: "영상과 음성을 별도 베어러로 나누자 40~60MHz에서 영상 처리량이 보장 속도(VR 45Mbps)에 크게 못 미쳤습니다. 원인을 추적해 기본 라운드로빈 LC 분배가 음성 LC에서 남는 전송 블록 용량을 영상 LC에 넘겨주지 않는다는 점을 찾았고, LC 버퍼 양에 따라 남는 용량을 재분배하도록 고쳤습니다."
+    - heading: "결과"
+      text: "40MHz 기준 VR 영상 처리량이 26.4Mbps에서 44.2Mbps로, 비어 있는 전송 블록 비율이 43%에서 0.1%로 개선되었고, 음성도 보장 속도(0.6Mbps)를 계속 만족했습니다. 우수연구상은 받지 못했지만, 현장 심사와 질문에 답하며 연구의 한계와 다음 단계를 더 분명히 정리할 수 있었습니다."
+
 - id: "connect6-ai"
   company: "Connect6(육목) AI 에이전트"
   title: "인공지능 수업 과제 (개인)"
