@@ -324,3 +324,10 @@ footer a:focus-visible,
   background: hsl(var(--muted));
   border-color: hsl(var(--primary) / 0.5);
 }
+
+/* 메뉴 글자가 두 줄로 꺾이지 않게 하고, 로고(이름)도 한 줄로 유지 */
+#desktop-nav .nav-link,
+#desktop-nav .btn,
+#navbar .font-display {
+  white-space: nowrap;
+}

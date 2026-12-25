@@ -9,7 +9,8 @@
 
   // Show correct nav elements based on viewport
   function updateNavVisibility() {
-    var isDesktop = window.innerWidth >= 768;
+    // 메뉴 글자가 길어진 영어 화면과 언어 버튼까지 한 줄에 들어가도록 1024px 이상에서만 펼친 메뉴 사용
+    var isDesktop = window.innerWidth >= 1024;
     if (desktopNav) desktopNav.style.display = isDesktop ? 'flex' : 'none';
     if (hamburgerBtn) hamburgerBtn.style.display = isDesktop ? 'none' : 'block';
     if (timelineLine) timelineLine.style.display = isDesktop ? 'block' : 'none';
