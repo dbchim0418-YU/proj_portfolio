@@ -2,7 +2,7 @@
 - category: "연구에 사용한 기술"
   items:
     - name: "C++"
-      explanation: "ns-3 5G-LENA의 스케줄러 코드(C++)를 분석하고, 다중 플로우를 위해 TFT, 베어러 연결 부분을 수정했습니다. (베어러 단계까지 구현)"
+      explanation: "ns-3 5G-LENA의 스케줄러 코드(C++)를 분석하고, 다중 플로우를 위해 TFT, 베어러 연결 부분과 LC 간 전송 블록 용량 분배 코드를 수정했습니다."
     - name: "Linux (Ubuntu)"
       explanation: "ns-3 시뮬레이터 빌드, 실행 환경을 구성했습니다."
 
