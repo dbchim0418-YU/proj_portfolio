@@ -1,0 +1,26 @@
+# Skills (English). Each skill lists where I actually used it.
+- category: "Research"
+  items:
+    - name: "C++"
+      explanation: "Analyzed the ns-3 5G-LENA scheduler code (C++) and modified the TFT and bearer mapping and the transport block capacity split between LCs for multi-flow support."
+    - name: "Linux (Ubuntu)"
+      explanation: "Set up the build and run environment for the ns-3 simulator."
+
+- category: "Development & collaboration"
+  items:
+    - name: "Python"
+      explanation: "Built a Connect6 game AI in my AI course, a photo classification feature on a Flask web server, and image storage and DICOM input for a Streamlit-based PACS in team projects."
+
+    - name: "AWS (EC2, S3, Rekognition, SQS, SNS)"
+      explanation: "In Pick & Keep, classified photos with Rekognition and separated upload and classification with an SQS queue and worker, making processing about 2.8× faster."
+
+    - name: "Firebase (Authentication, Firestore)"
+      explanation: "In the PACS project, implemented login, role-based permissions, and transactional storage of case and image records."
+
+    - name: "Git, GitHub Actions"
+      explanation: "Committed this portfolio site in small steps and set up GitHub Actions to build it with Hugo and deploy it to GitHub Pages on every push to main. In team projects, collaborated through branches, pull requests and code review."
+
+- category: "Strengths"
+  items:
+    - name: "Paper analysis, presentations"
+      explanation: "Summarized scheduler papers and presented them at lab seminars and a BK21 poster session."
