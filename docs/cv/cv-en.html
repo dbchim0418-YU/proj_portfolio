@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chaemin Yu CV</title>
+<!--
+  영문 이력서 원본입니다. 이 파일을 고친 뒤 PDF로 다시 만들어
+  site/static/files/cv-yu-chaemin-en.pdf 를 바꿔 넣습니다.
+  만드는 방법: 브라우저(Edge, Chrome)로 열기 → Ctrl + P → 대상 'PDF로 저장',
+  용지 A4, 여백 '없음', '배경 그래픽' 켜기 → 저장
+  글꼴은 사이트에 들어 있는 Pretendard를 그대로 씁니다.
+-->
+<style>
+  @font-face { font-family: 'Pretendard'; font-weight: 400; src: url('../../site/static/fonts/pretendard/Pretendard-Regular.subset.woff2') format('woff2'); }
+  @font-face { font-family: 'Pretendard'; font-weight: 600; src: url('../../site/static/fonts/pretendard/Pretendard-SemiBold.subset.woff2') format('woff2'); }
+  @font-face { font-family: 'Pretendard'; font-weight: 700; src: url('../../site/static/fonts/pretendard/Pretendard-Bold.subset.woff2') format('woff2'); }
+  @page { size: A4; margin: 0; }
+  :root { --navy: #1e2a44; --accent: #2563eb; --ink: #1f2937; --muted: #5b6474; --line: #d7dce5; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; }
+  body { font-family: 'Pretendard', system-ui, sans-serif; color: var(--ink); font-size: 8.9pt; line-height: 1.42; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 297mm; padding: 12mm 15mm 8mm; overflow: hidden; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.5px solid var(--navy); padding-bottom: 4mm; }
+  h1 { margin: 0; font-size: 22pt; font-weight: 700; color: var(--navy); letter-spacing: 0.02em; }
+  .field { margin: 1.5mm 0 0; font-size: 10.5pt; font-weight: 600; color: var(--accent); }
+  .tagline { margin: 1mm 0 0; color: var(--muted); }
+  .links { white-space: nowrap; text-align: right; font-size: 8.8pt; color: var(--muted); line-height: 1.7; }
+  .links a { color: var(--ink); text-decoration: none; }
+  .links b { font-weight: 600; color: var(--navy); margin-right: 2.5mm; }
+  section { margin-top: 3.8mm; }
+  h2 { margin: 0 0 2mm; font-size: 10.5pt; font-weight: 700; color: var(--navy); display: flex; align-items: center; gap: 2.5mm; }
+  h2::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+  .item { display: grid; grid-template-columns: 28mm 1fr; column-gap: 4mm; margin-bottom: 2.4mm; }
+  .when { color: var(--muted); font-size: 8.8pt; padding-top: 0.4mm; }
+  .what h3 { margin: 0; font-size: 9.6pt; font-weight: 700; }
+  .what .sub { margin: 0.3mm 0 1mm; color: var(--muted); font-size: 8.9pt; }
+  .what .title-en { margin: 0 0 1mm; font-size: 8.9pt; font-style: italic; color: var(--ink); }
+  ul { margin: 0; padding-left: 4.2mm; }
+  li { margin: 0.3mm 0; }
+  li::marker { color: var(--accent); }
+  .num { font-weight: 600; color: var(--navy); }
+  .skills { display: grid; grid-template-columns: 28mm 1fr; column-gap: 4mm; row-gap: 1.2mm; }
+  .skills dt { font-weight: 600; color: var(--navy); }
+  .skills dd { margin: 0; }
+  footer { margin-top: 4mm; font-size: 7.8pt; color: var(--muted); text-align: right; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div>
+      <h1>Chaemin Yu</h1>
+      <p class="field">Network &amp; Wireless Communication</p>
+      <p class="tagline">Undergraduate researcher in wireless resource scheduling.</p>
+    </div>
+    <div class="links">
+      <div><b>Email</b><a href="mailto:dbchim0418@gmail.com">dbchim0418@gmail.com</a></div>
+      <div><b>Portfolio</b><a href="https://dbchim0418-yu.github.io/proj_portfolio/en/">dbchim0418-yu.github.io/proj_portfolio</a></div>
+      <div><b>GitHub</b><a href="https://github.com/dbchim0418-YU">github.com/dbchim0418-YU</a></div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Education</h2>
+    <div class="item">
+      <div class="when">Mar 2024 – Present</div>
+      <div class="what"><h3>Jeonbuk National University, B.S. in Computer Science and Artificial Intelligence</h3></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Research Experience</h2>
+    <div class="item">
+      <div class="when">Jul 2026 – Present</div>
+      <div class="what">
+        <h3>5G NR MAC Scheduler Research</h3>
+        <p class="sub">NEXT Lab (undergraduate networking lab), Undergraduate researcher</p>
+        <ul>
+          <li>Reproduced a Lyapunov-based (DPPA) MAC scheduler in ns-3 5G-LENA and extended it to multiple flows per device</li>
+          <li>Split video and audio into separate bearers for VR and cloud-gaming devices with per-flow 5QI and GFBR (C++, Ubuntu)</li>
+          <li>Traced missed video GFBR at 40–60 MHz to LC capacity allocation and fixed it with buffer-aware redistribution:
+              VR video throughput at 40 MHz <span class="num">26.4 → 44.2 Mbps</span>, unused transport block share <span class="num">43% → 0.1%</span></li>
+          <li>Next: designing LC-level DPPA scheduling that reflects each flow's QoS</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Presentations</h2>
+    <div class="item">
+      <div class="when">Nov 10, 2026</div>
+      <div class="what">
+        <h3>JBNU BK21 Graduate Week (JIANT-WEEK) poster session, first author</h3>
+        <p class="title-en">Toward Flow-Aware MAC Scheduling for Next-Generation Wireless Networks: Multi-Flow QoS Evaluation for XR Services Using ns-3 5G-LENA</p>
+        <ul>
+          <li>Undergraduate presenter at a graduate-focused session; did the design, simulations, poster and talk myself</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="item">
+      <div class="when">Nov – Dec 2026</div>
+      <div class="what">
+        <h3>Pick &amp; Keep: Selective Photo Cloud Backup with AI Classification</h3>
+        <p class="sub">Cloud Computing team project (2 people), AI classification and web UI; AWS, Flask</p>
+        <ul>
+          <li>Designed Rekognition-based photo grouping and screenshot detection rules: accuracy <span class="num">66% → 78%</span>, <span class="num">0</span> photos misjudged as screenshots</li>
+          <li>Separated upload and classification with an SQS queue and worker: 20 photos classified in <span class="num">21.6 s → 7.8 s</span>; SHA-256 cache avoids repeat AI calls</li>
+        </ul>
+      </div>
+    </div>
+    <div class="item">
+      <div class="when">Nov – Dec 2026</div>
+      <div class="what">
+        <h3>ER Reading Discrepancy Management PACS</h3>
+        <p class="sub">Beginner Project team project (3 people), login, database, deployment; Streamlit, Firebase</p>
+        <ul>
+          <li>Built Firebase login with role-based permissions, DICOM metadata checks for chest X-rays, and safe file/database storage</li>
+          <li>Measured server AI inference time (about 10.8 s) to justify result caching; deployed a version passing <span class="num">507</span> tests to JCloud</li>
+        </ul>
+      </div>
+    </div>
+    <div class="item">
+      <div class="when">Spring 2026</div>
+      <div class="what">
+        <h3>Connect6 AI Agent</h3>
+        <p class="sub">Artificial Intelligence course assignment (individual), Python</p>
+        <ul>
+          <li>Replaced a timing-out Minimax search with top-6 candidate pair evaluation: about <span class="num">200 ms</span> per move, <span class="num">8–0</span> in the basic benchmark</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Languages</dt><dd>C++ (ns-3 scheduler analysis and changes), Python (Flask, Streamlit, AI agent)</dd>
+      <dt>Cloud, tools</dt><dd>AWS (EC2, S3, Rekognition, SQS, SNS), Firebase, ns-3 5G-LENA, Linux (Ubuntu), Git, GitHub Actions</dd>
+      <dt>Knowledge</dt><dd>5G NR MAC scheduling, QoS (5QI, GFBR), bearers and logical channels, Lyapunov optimization</dd>
+      <dt>Interests</dt><dd>AI-based radio resource control with O-RAN xApps, 6G, satellite communication</dd>
+    </dl>
+  </section>
+
+  <footer>As of December 2026</footer>
+</div>
+</body>
+</html>
