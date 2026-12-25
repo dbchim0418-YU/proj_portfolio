@@ -9,7 +9,13 @@
 - category: "수업과 과제"
   items:
     - name: "Python"
-      explanation: "인공지능 수업에서 육목(Connect6) 대전 AI 에이전트를 구현했습니다."
+      explanation: "인공지능 수업에서 육목(Connect6) 대전 AI 에이전트를, 팀 프로젝트에서 Flask 웹 서버의 사진 분류 기능과 Streamlit 기반 PACS의 영상 저장, DICOM 입력 기능을 구현했습니다."
+
+    - name: "AWS (EC2, S3, Rekognition, SQS, SNS)"
+      explanation: "Pick & Keep에서 Rekognition으로 사진을 분류하고, SQS 큐와 워커로 업로드와 분류를 나눠 처리 시간을 약 2.8배 줄였습니다."
+
+    - name: "Firebase (Authentication, Firestore)"
+      explanation: "PACS 프로젝트에서 로그인과 역할별 권한, 케이스와 영상 기록 저장을 트랜잭션으로 구현했습니다."
 
     - name: "Git, GitHub Actions"
       explanation: "이 포트폴리오 사이트를 작은 단위로 나눠 커밋하고, main에 push하면 GitHub Actions가 Hugo로 빌드해 GitHub Pages에 자동 배포하도록 구성했습니다."
