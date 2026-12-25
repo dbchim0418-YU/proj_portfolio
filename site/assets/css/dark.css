@@ -70,3 +70,19 @@ html[data-theme="dark"] .hero-photo img {
 .theme-toggle .theme-icon-sun { display: none; }
 html[data-theme="dark"] .theme-toggle .theme-icon-sun { display: block; }
 html[data-theme="dark"] .theme-toggle .theme-icon-moon { display: none; }
+
+/* 바닥글은 원래 '글자색을 배경으로' 뒤집어 쓰므로, 어두운 화면에서는 밝아지지 않게 고정 */
+html[data-theme="dark"] footer {
+  background-color: #050a14 !important;
+  color: hsl(var(--foreground)) !important;
+  border-top-color: hsl(var(--border)) !important;
+}
+
+/* 키보드 포커스 테두리: 어두운 바탕에서는 밝은 파랑, 밝은 파랑 버튼 위에서는 흰색으로 구분 */
+html[data-theme="dark"] a:focus-visible,
+html[data-theme="dark"] button:focus-visible {
+  outline-color: #93c5fd;
+}
+html[data-theme="dark"] .btn-primary:focus-visible {
+  outline-color: #ffffff;
+}
