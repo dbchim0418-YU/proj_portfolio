@@ -8,7 +8,7 @@
 
       <!-- 원본 테마는 기술을 눌러야 설명이 보였으나, 사용 사례를 바로 읽을 수 있도록 항상 표시 -->
       <div style="display: flex; flex-direction: column; gap: 2rem;">
-        {{ range hugo.Data.skills }}
+        {{ range (partial "lang-data.html" .).skills }}
         <div>
           <h3 class="text-muted font-bold uppercase tracking-widest mb-3" style="font-size: 0.75rem;">{{ .category }}</h3>
           <ul class="skill-cards">
