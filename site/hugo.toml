@@ -45,3 +45,4 @@ disableKinds = ['taxonomy', 'term', 'rss']
       tagline = "I research radio resource scheduling for wireless networks."
       profileImageAlt = "Avatar showing wireless links spreading from a base station to several devices"
       description = "Portfolio of Chaemin Yu, an undergraduate researcher working on 5G MAC scheduling."
+      cv = "files/cv-yu-chaemin-en.pdf"  # 영어 첫 화면의 CV 버튼은 영문 이력서를 엶 (원본: docs/cv/cv-en.html)
