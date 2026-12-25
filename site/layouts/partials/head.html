@@ -20,6 +20,10 @@
 <link rel="canonical" href="{{ .Permalink }}">
 {{- end }}
 
+{{- /* 모바일 브라우저 주소창 색: 밝은 화면은 흰색, 어두운 화면은 남색 */}}
+<meta name="theme-color" content="#fcfcfc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a1020" media="(prefers-color-scheme: dark)">
+
 <!-- Favicon -->
 <link rel="icon" type="image/svg+xml" href="{{ .Site.Params.favicon | relURL }}">
 
