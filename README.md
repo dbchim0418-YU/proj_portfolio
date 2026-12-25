@@ -88,6 +88,7 @@ proj_portfolio/
 | 색, 글꼴, 간격 같은 스타일 | `site/assets/css/custom.css` |
 | 메뉴 이동, 뒤로 가기, 모바일 메뉴 동작 | `site/assets/js/nav.js` |
 | 다크 모드 색, 전환 버튼 동작 | `site/assets/css/dark.css`, `site/assets/js/theme.js` (첫 적용은 `site/layouts/partials/head.html`) |
+| 인쇄하거나 PDF로 저장할 때의 모양 | `site/assets/css/print.css` |
 | 아바타 그림, 글꼴 파일 | `site/static/images/`, `site/static/fonts/` |
 | 이력서 PDF | `docs/cv/cv.html`을 고친 뒤 브라우저에서 PDF로 저장해 `site/static/files/cv-yu-chaemin.pdf`를 교체 (방법은 파일 맨 위 주석 참고) |
 
