@@ -1,0 +1,52 @@
+# Research & Projects (English). Same structure and ids as data/experience.yaml.
+- id: "research-5g-mac"
+  company: "5G NR MAC Scheduler Research"
+  title: "Undergraduate researcher, networking lab"
+  period: "Jul 2026 – Present"
+  status: "Ongoing"
+  context: "Extending a Lyapunov-based MAC scheduler to multiple flows per device in the ns-3 5G-LENA simulator"
+  tags: ["C++", "ns-3 5G-LENA", "Ubuntu", "Lyapunov optimization", "5G NR MAC"]
+  bullets: []
+  details:
+    - heading: "Goal"
+      text: "To understand how radio resources can be scheduled so that quality of service (QoS) is kept when several services share a 5G network, and to extend an existing Lyapunov-based scheduler to a multi-flow setting."
+    - heading: "My role"
+      text: "The topic and direction were set with my advisor in the lab. My own work was:"
+      items:
+        - "Reading related papers and summarizing the concepts and techniques"
+        - "Building and running the ns-3 (5G-LENA) environment"
+        - "Running the scheduler and extending it to multiple flows on my own (separate video and audio bearers, per-flow QoS settings, LC capacity redistribution)"
+        - "Presenting progress at lab seminars, and presenting interim results at the BK21 Graduate Week poster session"
+    - heading: "Process and choices"
+      text: "I worked in the order of paper review → simulator build → reproducing the existing scheduler → multi-flow extension. Testing a 5G scheduler without real equipment requires a simulator, so I used ns-3, which is widely used in networking research. I chose its 5G-LENA module because the reference paper used it, which let me reproduce the published results before extending them."
+    - heading: "Outputs"
+      text: "Concept summary slides, reproduction results of the existing scheduler, multi-flow simulation code and results, and a poster. (Interim result) When video and audio were split into separate bearers for VR and cloud-gaming devices, the UE-level scheduler could not meet the guaranteed bit rate (GFBR) for video at 40–60 MHz. After tracing the cause to how capacity is divided between LCs and fixing it, VR video throughput at 40 MHz recovered from 26.4 Mbps to 44.2 Mbps. Details are in the [poster presentation](#poster-jiant-week)."
+    - heading: "What I learned and next steps"
+      text: "Running the scheduler taught me how 5G-LENA classifies packets with TFTs (traffic filters), maps them to bearers, and then to MAC logical channels (LCs). The experiments showed that UE-level scheduling alone cannot guarantee per-flow QoS, and that my redistribution fix only looks at buffer size, not QoS. Next, I am designing LC-level Lyapunov (DPPA) scheduling that reflects each LC's state and QoS, aiming to meet the guaranteed rate of every flow."
+
+- id: "poster-jiant-week"
+  company: "BK21 Graduate Week (JIANT-WEEK) Poster Presentation"
+  title: "Jeonbuk National University BK21 academic poster session, presenter (first author)"
+  period: "Nov 10, 2026"
+  status: "Completed"
+  context: "Toward Flow-Aware MAC Scheduling for Next-Generation Wireless Networks: Multi-Flow QoS Evaluation for XR Services Using ns-3 5G-LENA"
+  tags: ["ns-3 5G-LENA", "XR QoS", "Poster presentation"]
+  bullets: []
+  image:
+    src: "images/poster-jiant-week.jpg"
+    alt: "JIANT-WEEK poster in six parts: background, MAC scheduling basics, the existing Lyapunov approach, multi-flow contributions, throughput result charts, and conclusions with future work"
+    caption: "Poster preview (A0, co-authored with my advisor)"
+  details:
+    - heading: "Goal"
+      text: "I joined an academic poster session aimed mainly at graduate students as an undergraduate researcher, presented interim results of my 5G MAC scheduler research, and went through on-site judging."
+    - heading: "My role"
+      text: "The research direction was set with my advisor, and I did all of the following myself:"
+      items:
+        - "Designing multi-flow scenarios for XR services (VR, cloud gaming) and setting per-flow 5QI and GFBR"
+        - "Running ns-3 5G-LENA simulations and analyzing results by bandwidth (40–100 MHz)"
+        - "Modifying the LC capacity allocation code (buffer-aware redistribution)"
+        - "Making the poster, presenting on site and answering questions"
+    - heading: "Problem and solution"
+      text: "After splitting video and audio into separate bearers, video throughput at 40–60 MHz fell far below its guaranteed rate (45 Mbps for VR). I traced the cause to the default round-robin LC allocation, which does not pass unused transport block capacity from the audio LC to the video LC, and changed it to redistribute unused capacity based on LC buffer occupancy."
+    - heading: "Results"
+      text: "At 40 MHz, VR video throughput improved from 26.4 Mbps to 44.2 Mbps and the share of unused transport block bytes dropped from 43% to 0.1%, while audio still met its guaranteed rate (0.6 Mbps). I did not receive an award, but answering judges' and visitors' questions helped me state the limits of the work and the next steps more clearly."
