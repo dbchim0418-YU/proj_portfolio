@@ -16,6 +16,8 @@
 <meta name="description" content="{{ .Site.Params.description }}">
 {{- if eq .Kind "404" }}
 <meta name="robots" content="noindex">
+{{- else }}
+<link rel="canonical" href="{{ .Permalink }}">
 {{- end }}
 
 <!-- Favicon -->
@@ -26,6 +28,8 @@
 <meta property="og:description" content="{{ .Site.Params.description }}">
 <meta property="og:image" content="{{ .Site.Params.ogImage | absURL }}">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ .Site.Title }}">
+<meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="{{ .Permalink }}">
 
 <!-- Twitter Card -->
