@@ -20,7 +20,7 @@ It is available in Korean (default) and English (`/en/`), with dark mode, a down
 | --- | --- |
 | ![데스크톱 1440px 첫 화면](docs/screenshots/desktop-1440.png) | ![모바일 390px 첫 화면](docs/screenshots/mobile-390.png) |
 
-2026-11-04 15:28 KST, Microsoft Edge 156 개발자 도구의 반응형 모드로 공개 사이트를 캡처했습니다.
+2026-11-04 15:28 KST, Microsoft Edge 156 개발자 도구의 반응형 모드로 공개 사이트를 캡처했습니다. 접근성, 링크, 용량, 키보드 등을 다시 시험하고 발견한 문제를 고친 기록은 [docs/TEST_REPORT.md](docs/TEST_REPORT.md)에 있습니다.
 
 | 다크 모드 데스크톱 | 다크 모드 모바일 |
 | --- | --- |
@@ -60,7 +60,7 @@ proj_portfolio/
 │  ├─ i18n/                      # 메뉴, 버튼 같은 화면 문구 (ko.yaml, en.yaml)
 │  ├─ layouts/                   # 테마 템플릿을 덮어쓴 파일 (한국어화, 기능 수정)
 │  ├─ assets/                    # 사이트 전용 CSS, JS
-│  ├─ static/                    # 아바타, 포스터 이미지, 이력서 PDF, Pretendard와 Inter 글꼴
+│  ├─ static/                    # 아바타, 포스터 이미지, 이력서 PDF, Pretendard(가변, 경량판)와 Inter 글꼴
 │  └─ themes/template/           # Kiyomi Portfolio 테마 원본 (수정하지 않음)
 ├─ docs/                         # 동작 확인 기록, 스크린샷, 이력서 원본(cv/cv.html)
 ├─ prepare_github_pages.py       # 수업 제공 준비 스크립트
@@ -127,7 +127,8 @@ proj_portfolio/
 | --- | --- | --- | --- | --- |
 | Kiyomi Portfolio 테마 | 사이트 전체 레이아웃, 스타일, 스크립트 (`site/themes/template/`) | 외부 자료 | https://github.com/mathscantor/hugo-theme-kiyomi-portfolio | MIT 라이선스. 원문은 [LICENSE](LICENSE), [site/themes/template/LICENSE](site/themes/template/LICENSE) |
 | 테마 템플릿 수정본 | `site/layouts/`, `site/assets/js/nav.js` | 외부 자료를 직접 수정 | 위 테마 원본 | MIT 라이선스를 따름 |
-| Pretendard 1.3.9 글꼴 (경량판) | 한글 글꼴 (`site/static/fonts/pretendard/`) | 외부 자료 | https://github.com/orioncactus/pretendard | SIL Open Font License 1.1. 원문은 [LICENSE.txt](site/static/fonts/pretendard/LICENSE.txt) |
+| Pretendard 1.3.9 가변 글꼴 (동적 서브셋) | 사이트의 한글 글꼴 (`site/static/fonts/pretendard-variable/`, `site/assets/css/pretendard.css`) | 외부 자료 | https://github.com/orioncactus/pretendard | SIL Open Font License 1.1. 원문은 [LICENSE.txt](site/static/fonts/pretendard-variable/LICENSE.txt) |
+| Pretendard 1.3.9 글꼴 (경량판) | 이력서 원본의 한글 글꼴 (`site/static/fonts/pretendard/`) | 외부 자료 | https://github.com/orioncactus/pretendard | SIL Open Font License 1.1. 원문은 [LICENSE.txt](site/static/fonts/pretendard/LICENSE.txt) |
 | Inter 4 글꼴 (가변, 라틴 문자) | 영문 본문 (`site/static/fonts/inter/`, 사이트 안에서 불러옴) | 외부 자료 | https://github.com/rsms/inter (Fontsource 배포본 5.3.2) | SIL Open Font License 1.1. 원문은 [LICENSE.txt](site/static/fonts/inter/LICENSE.txt) |
 | 준비 스크립트 `prepare_github_pages.py`, `.github/` | 배포 준비와 GitHub Actions 빌드 | 수업 제공 자료 | 2026학년도 초급프로젝트 | 수업 안내에 따름 |
 | 포스터 미리보기 `poster-jiant-week.jpg` | 연구 활동의 포스터 발표 카드 | 직접 제작 (본인이 만든 포스터를 이미지로 변환) | 이 저장소 | 지도교수와 공동 표기, 별도 조건 없음 |
