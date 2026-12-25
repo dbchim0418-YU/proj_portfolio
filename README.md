@@ -3,10 +3,16 @@
 무선 네트워크의 자원 스케줄링을 연구하는 학부연구생 유채민의 개인 소개 사이트입니다.
 2026학년도 초급프로젝트 과제 1로 Hugo 테마를 골라 직접 설정하고, GitHub Actions로 GitHub Pages에 배포합니다.
 
-- 공개 사이트: https://dbchim0418-yu.github.io/proj_portfolio/
+- 공개 사이트: https://dbchim0418-yu.github.io/proj_portfolio/ (영어: https://dbchim0418-yu.github.io/proj_portfolio/en/)
 - 저장소: https://github.com/dbchim0418-YU/proj_portfolio
 - 사용 테마: [Kiyomi Portfolio](https://github.com/mathscantor/hugo-theme-kiyomi-portfolio) (MIT 라이선스)
 - 원본 테마의 영문 안내는 [site/themes/template/README.md](site/themes/template/README.md)에 그대로 남겨 두었습니다.
+
+## English summary
+
+Personal portfolio of Chaemin Yu, an undergraduate researcher at Jeonbuk National University working on 5G NR MAC scheduling.
+The site is built with Hugo (Kiyomi Portfolio theme) and deployed to GitHub Pages by GitHub Actions on every push to `main`.
+It is available in Korean (default) and English (`/en/`), with dark mode, a downloadable CV, and pages for research, team projects and a poster presentation.
 
 ## 화면
 
