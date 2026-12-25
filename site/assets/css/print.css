@@ -59,4 +59,11 @@
     padding-top: 1.5rem !important;
     padding-bottom: 1.5rem !important;
   }
+  /* 종이에서는 링크를 누를 수 없으므로 활동 카드 속 외부 링크는 주소를 함께 표시 */
+  .exp-detail a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-weight: 400;
+    font-size: 0.8em;
+    word-break: break-all;
+  }
 }
