@@ -11,11 +11,22 @@
   </main>
   {{- partial "footer.html" . -}}
 
+  {{- /* 사진을 크게 볼 때 쓰는 확대 창. 닫기 버튼, Esc, 바깥 부분 클릭으로 닫힘 */}}
+  <dialog class="lightbox" id="lightbox" aria-label="이미지 크게 보기">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="닫기">
+      <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      <span>닫기</span>
+    </button>
+    <img id="lightbox-img" src="" alt="">
+  </dialog>
+
   {{/* 기술 설명 펼치기(skills-toggle.js)와 떠 있는 연락 버튼(contact-fab.js)은 더 이상 쓰지 않아 불러오지 않음 */}}
   {{ $scrollReveal := resources.Get "js/scroll-reveal.js" }}
   {{ $nav := resources.Get "js/nav.js" }}
   {{ if $scrollReveal }}<script defer src="{{ $scrollReveal.RelPermalink }}"></script>{{ end }}
   {{ if $nav }}<script defer src="{{ $nav.RelPermalink }}"></script>{{ end }}
+  {{ $lightbox := resources.Get "js/lightbox.js" }}
+  {{ if $lightbox }}<script defer src="{{ $lightbox.RelPermalink }}"></script>{{ end }}
   {{ $theme := resources.Get "js/theme.js" }}
   {{ if $theme }}<script defer src="{{ $theme.RelPermalink }}"></script>{{ end }}
 </body>
