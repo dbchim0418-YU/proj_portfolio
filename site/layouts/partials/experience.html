@@ -43,6 +43,12 @@
                   </ul>
                   {{ end }}
 
+                  {{ with $exp.tags }}
+                  <div class="exp-tags" aria-label="사용한 기술">
+                    {{ range . }}<span class="exp-tag">{{ . }}</span>{{ end }}
+                  </div>
+                  {{ end }}
+
                   {{ with $exp.image }}
                   <figure class="exp-figure">
                     <a href="{{ .src | relURL }}" target="_blank" rel="noopener" aria-label="{{ .caption }} 크게 보기 (새 탭에서 열림)">
