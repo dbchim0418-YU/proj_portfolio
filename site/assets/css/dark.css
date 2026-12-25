@@ -27,3 +27,24 @@ html[data-theme="dark"] {
   --input: 220 24% 20%;
   --ring: 213 94% 78%;
 }
+
+/* 테마 CSS에 직접 적힌 남색, 흰색을 어두운 화면에 맞게 조정 */
+html[data-theme="dark"] .bg-navy {
+  background-color: #0f1a2e;
+  border-top: 1px solid hsl(var(--border));
+  border-bottom: 1px solid hsl(var(--border));
+}
+html[data-theme="dark"] .timeline-dot {
+  background-color: hsl(var(--primary));
+  border-color: #0f1a2e;
+}
+html[data-theme="dark"] .contact-link:hover .contact-icon {
+  background-color: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+}
+html[data-theme="dark"] .navbar.scrolled {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+html[data-theme="dark"] .hero-photo img {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+}
