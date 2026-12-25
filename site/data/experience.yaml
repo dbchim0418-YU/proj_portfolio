@@ -86,6 +86,7 @@
   period: "2026년 11월 10일"
   status: "완료"
   context: "Toward Flow-Aware MAC Scheduling for Next-Generation Wireless Networks: Multi-Flow QoS Evaluation for XR Services Using ns-3 5G-LENA"
+  tags: ["ns-3 5G-LENA", "XR QoS", "포스터 발표"]
   bullets: []
   image:
     src: "images/poster-jiant-week.jpg"
