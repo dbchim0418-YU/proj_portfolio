@@ -4,7 +4,7 @@
   {{- partial "head.html" . -}}
 </head>
 <body>
-  <a href="#main" class="skip-link">본문 바로가기</a>
+  <a href="#main" class="skip-link">{{ T "skip_link" }}</a>
   {{- partial "nav.html" . -}}
   <main id="main" tabindex="-1">
     {{- block "main" . }}{{ end -}}
@@ -12,10 +12,10 @@
   {{- partial "footer.html" . -}}
 
   {{- /* 사진을 크게 볼 때 쓰는 확대 창. 닫기 버튼, Esc, 바깥 부분 클릭으로 닫힘 */}}
-  <dialog class="lightbox" id="lightbox" aria-label="이미지 크게 보기">
-    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="닫기">
+  <dialog class="lightbox" id="lightbox" aria-label="{{ T "lightbox_label" }}">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="{{ T "close" }}">
       <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
-      <span>닫기</span>
+      <span>{{ T "close" }}</span>
     </button>
     <img id="lightbox-img" src="" alt="">
   </dialog>

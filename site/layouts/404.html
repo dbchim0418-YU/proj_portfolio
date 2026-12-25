@@ -2,11 +2,11 @@
 <section class="section" style="min-height: 70vh; display: flex; align-items: center;">
   <div class="container" style="max-width: 42rem; text-align: center;">
     <p class="text-primary font-bold" style="font-size: 3rem; margin-bottom: 0.5rem;">404</p>
-    <h1 class="font-bold mb-5" style="font-size: 1.75rem;">페이지를 찾을 수 없습니다</h1>
-    <p class="text-muted mb-10">주소가 바뀌었거나 잘못 입력되었을 수 있습니다. 아래 버튼으로 첫 화면에 돌아가 원하는 내용을 찾아 주세요.</p>
+    <h1 class="font-bold mb-5" style="font-size: 1.75rem;">{{ T "notfound_title" }}</h1>
+    <p class="text-muted mb-10">{{ T "notfound_text" }}</p>
     <div class="flex gap-4 items-center" style="flex-wrap: wrap; justify-content: center;">
-      <a href="{{ "" | relURL }}" class="btn btn-primary btn-lg">첫 화면으로 돌아가기</a>
-      <a href="{{ "" | relURL }}#experience" class="btn btn-outline btn-lg">연구와 프로젝트 보기</a>
+      <a href="{{ "" | relLangURL }}" class="btn btn-primary btn-lg">{{ T "notfound_home" }}</a>
+      <a href="{{ "" | relLangURL }}#experience" class="btn btn-outline btn-lg">{{ T "hero_cta" }}</a>
     </div>
   </div>
 </section>
