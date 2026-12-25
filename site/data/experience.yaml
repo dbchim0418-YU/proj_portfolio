@@ -1,5 +1,6 @@
 # 연구와 프로젝트 (진행 중인 활동 먼저, 그다음 최신순). 각 항목은 '연구와 프로젝트' 섹션의 카드 하나로 표시됩니다.
 # id: 주소 뒤에 #id를 붙여 해당 활동으로 바로 이동할 때 쓰는 이름
+# tags: 카드 위쪽에 표시할 사용 기술 태그
 # details: 제목(heading)과 문단(text) 또는 번호 목록(items)으로 이루어진 상세 설명
 - id: "research-5g-mac"
   company: "5G NR MAC 스케줄러 연구"
@@ -7,6 +8,7 @@
   period: "2026년 7월 ~ 현재"
   status: "진행 중"
   context: "ns-3 5G-LENA 시뮬레이터에서 Lyapunov 기반 MAC 스케줄러를 단말 내 다중 플로우 환경으로 확장하는 연구"
+  tags: ["C++", "ns-3 5G-LENA", "Ubuntu", "Lyapunov 최적화", "5G NR MAC"]
   bullets: []
   details:
     - heading: "목적"
