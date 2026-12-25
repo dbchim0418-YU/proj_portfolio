@@ -1,6 +1,9 @@
 baseURL = 'https://example.org/'
 locale = 'ko'
 title = '유채민 | 무선 네트워크 포트폴리오'
+# 분류 페이지(categories, tags)와 RSS는 쓰지 않으므로 만들지 않음 (sitemap에 빈 주소가 들어가지 않게)
+# [params] 아래에 있으면 사이트 설정이 아니라 params 값으로 읽혀 적용되지 않으므로 맨 위에 둠
+disableKinds = ['taxonomy', 'term', 'rss']
 
 
 [params]
@@ -16,7 +19,6 @@ title = '유채민 | 무선 네트워크 포트폴리오'
   ogImage = "images/og-image.png"  # 메신저, SNS 미리보기용 (SVG는 대부분 지원하지 않아 PNG 사용)
   description = "5G MAC 스케줄러를 연구하는 학부연구생 유채민의 포트폴리오입니다."
 
-disableKinds = ['taxonomy', 'term']
 
 [module]
   [module.hugoVersion]
