@@ -75,7 +75,7 @@ proj_portfolio/
 | --- | --- |
 | 이름, 첫 화면 소개 문구, 분야 표시, GitHub 주소, 아바타 | `site/hugo.toml`의 `[params]` |
 | 소개 섹션 (관심 분야, 학습 목표) | `site/content/_index.md` |
-| 연구 활동, 그 밖의 활동 | `site/data/experience.yaml` |
+| 연구 활동, 팀 프로젝트, 발표 ('연구와 프로젝트' 섹션) | `site/data/experience.yaml` |
 | 기술과 사용 사례 | `site/data/skills.yaml` |
 | 학력 | `site/data/education.yaml` |
 | 섹션 구성, 문구, 메뉴 | `site/layouts/` 아래 파일 (테마 원본을 복사해 수정한 파일) |
