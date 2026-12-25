@@ -18,6 +18,11 @@
 <meta name="robots" content="noindex">
 {{- else }}
 <link rel="canonical" href="{{ .Permalink }}">
+{{- /* 같은 내용의 다른 언어 주소를 검색 엔진에 알림 (한국어 기본) */}}
+{{- range .AllTranslations }}
+<link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
+{{- end }}
+<link rel="alternate" hreflang="x-default" href="{{ (index hugo.Sites 0).Home.Permalink }}">
 {{- end }}
 
 {{- /* 모바일 브라우저 주소창 색: 밝은 화면은 흰색, 어두운 화면은 남색 */}}
@@ -33,7 +38,7 @@
 <meta property="og:image" content="{{ .Site.Params.ogImage | absURL }}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ .Site.Title }}">
-<meta property="og:locale" content="ko_KR">
+<meta property="og:locale" content="{{ T "og_locale" }}">
 <meta property="og:url" content="{{ .Permalink }}">
 
 {{- /* 검색 엔진이 사이트 주인을 이해하도록 사람 정보(구조화 데이터)를 첫 화면에만 표시. 이메일, 위치는 넣지 않음 */}}
@@ -44,10 +49,10 @@
   "name" .Site.Params.firstName
   "url" .Site.BaseURL
   "image" (.Site.Params.ogImage | absURL)
-  "jobTitle" "학부연구생"
+  "jobTitle" (T "job_title")
   "description" .Site.Params.description
-  "knowsAbout" (slice "5G NR" "MAC 스케줄링" "무선 네트워크" "ns-3" "AWS")
-  "alumniOf" (dict "@type" "CollegeOrUniversity" "name" "전북대학교")
+  "knowsAbout" (slice "5G NR" (T "kw_mac") (T "kw_wireless") "ns-3" "AWS")
+  "alumniOf" (dict "@type" "CollegeOrUniversity" "name" (T "university"))
   "sameAs" (slice .Site.Params.github)
 }}
 <script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>

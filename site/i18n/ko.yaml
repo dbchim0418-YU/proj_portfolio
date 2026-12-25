@@ -39,3 +39,10 @@ footer_top: "맨 위로"
 notfound_title: "페이지를 찾을 수 없습니다"
 notfound_text: "주소가 바뀌었거나 잘못 입력되었을 수 있습니다. 아래 버튼으로 첫 화면에 돌아가 원하는 내용을 찾아 주세요."
 notfound_home: "첫 화면으로 돌아가기"
+
+# 검색 엔진, 공유 미리보기용
+og_locale: "ko_KR"
+job_title: "학부연구생"
+university: "전북대학교"
+kw_mac: "MAC 스케줄링"
+kw_wireless: "무선 네트워크"

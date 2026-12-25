@@ -39,3 +39,10 @@ footer_top: "Back to top"
 notfound_title: "Page not found"
 notfound_text: "The address may have changed or been mistyped. Use the button below to return to the home page."
 notfound_home: "Back to home"
+
+# For search engines and link previews
+og_locale: "en_US"
+job_title: "Undergraduate researcher"
+university: "Jeonbuk National University"
+kw_mac: "MAC scheduling"
+kw_wireless: "Wireless networks"
