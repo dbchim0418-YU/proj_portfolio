@@ -43,8 +43,9 @@ proj_portfolio/
 ├─ site/                         # 실제로 빌드되는 Hugo 사이트
 │  ├─ hugo.toml                  # 사이트 설정 (이름, 소개 문구, GitHub 주소 등)
 │  ├─ pages.json                 # 배포 주소(baseURL)와 테마 설정 (준비 스크립트가 생성)
-│  ├─ content/_index.md          # 소개 섹션 본문
-│  ├─ data/                      # 연구 활동, 기술, 학력 내용 (YAML)
+│  ├─ content/_index.md          # 소개 섹션 본문 (영어: _index.en.md)
+│  ├─ data/                      # 연구 활동, 기술, 학력 내용 (YAML, 영어는 data/en/)
+│  ├─ i18n/                      # 메뉴, 버튼 같은 화면 문구 (ko.yaml, en.yaml)
 │  ├─ layouts/                   # 테마 템플릿을 덮어쓴 파일 (한국어화, 기능 수정)
 │  ├─ assets/                    # 사이트 전용 CSS, JS
 │  ├─ static/                    # 아바타, 포스터 이미지, 이력서 PDF, Pretendard와 Inter 글꼴
@@ -79,18 +80,19 @@ proj_portfolio/
 
 | 바꾸고 싶은 내용 | 파일 |
 | --- | --- |
-| 이름, 첫 화면 소개 문구, 분야 표시, GitHub 주소, 아바타 | `site/hugo.toml`의 `[params]` |
-| 소개 섹션 (관심 분야, 학습 목표) | `site/content/_index.md` |
-| 연구 활동, 팀 프로젝트, 발표 ('연구와 프로젝트' 섹션) | `site/data/experience.yaml` |
-| 기술과 사용 사례 | `site/data/skills.yaml` |
-| 학력 | `site/data/education.yaml` |
+| 이름, 첫 화면 소개 문구, 분야 표시, GitHub 주소, 아바타 | `site/hugo.toml`의 `[params]` (영어 문구는 `[languages.en.params]`) |
+| 소개 섹션 (관심 분야, 학습 목표) | `site/content/_index.md` (영어: `_index.en.md`) |
+| 연구 활동, 팀 프로젝트, 발표 ('연구와 프로젝트' 섹션) | `site/data/experience.yaml` (영어: `site/data/en/experience.yaml`) |
+| 기술과 사용 사례 | `site/data/skills.yaml` (영어: `site/data/en/skills.yaml`) |
+| 학력 | `site/data/education.yaml` (영어: `site/data/en/education.yaml`) |
+| 메뉴, 버튼 같은 화면 문구 | `site/i18n/ko.yaml`, `site/i18n/en.yaml` (같은 키로 한국어, 영어 문구) |
 | 섹션 구성, 문구, 메뉴 | `site/layouts/` 아래 파일 (테마 원본을 복사해 수정한 파일) |
 | 색, 글꼴, 간격 같은 스타일 | `site/assets/css/custom.css` |
 | 메뉴 이동, 뒤로 가기, 모바일 메뉴 동작 | `site/assets/js/nav.js` |
 | 다크 모드 색, 전환 버튼 동작 | `site/assets/css/dark.css`, `site/assets/js/theme.js` (첫 적용은 `site/layouts/partials/head.html`) |
 | 인쇄하거나 PDF로 저장할 때의 모양 | `site/assets/css/print.css` |
 | 아바타 그림, 글꼴 파일 | `site/static/images/`, `site/static/fonts/` |
-| 이력서 PDF | `docs/cv/cv.html`을 고친 뒤 브라우저에서 PDF로 저장해 `site/static/files/cv-yu-chaemin.pdf`를 교체 (방법은 파일 맨 위 주석 참고) |
+| 이력서 PDF | `docs/cv/cv.html`(영문 `cv-en.html`)을 고친 뒤 브라우저에서 PDF로 저장해 `site/static/files/cv-yu-chaemin.pdf`(영문 `-en.pdf`)를 교체 (방법은 파일 맨 위 주석 참고) |
 
 `site/themes/template/` 안의 테마 원본은 직접 고치지 않습니다. 바꾸고 싶은 템플릿은 같은 경로로 `site/layouts/`에 복사해서 고치면 Hugo가 복사본을 우선 사용합니다.
 
