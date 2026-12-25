@@ -1,0 +1,5 @@
+{{- /* 검색 로봇 안내: 모든 페이지 수집 허용, 사이트맵 위치 알림 */ -}}
+User-agent: *
+Allow: /
+
+Sitemap: {{ "sitemap.xml" | absURL }}

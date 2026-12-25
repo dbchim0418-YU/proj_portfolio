@@ -1,5 +1,6 @@
 baseURL = 'https://example.org/'
 locale = 'ko'
+enableRobotsTXT = true  # layouts/robots.txt로 검색 로봇 안내 파일 생성
 title = '유채민 | 무선 네트워크 포트폴리오'
 # 분류 페이지(categories, tags)와 RSS는 쓰지 않으므로 만들지 않음 (sitemap에 빈 주소가 들어가지 않게)
 # [params] 아래에 있으면 사이트 설정이 아니라 params 값으로 읽혀 적용되지 않으므로 맨 위에 둠
