@@ -34,3 +34,7 @@
 <!-- 사이트 전용 스타일: 한글 글꼴(Pretendard) 등 -->
 {{ $customCSS := resources.Get "css/custom.css" }}
 {{ if $customCSS }}<link rel="stylesheet" href="{{ $customCSS.RelPermalink }}">{{ end }}
+
+<!-- 다크 모드 색 -->
+{{ $darkCSS := resources.Get "css/dark.css" }}
+{{ if $darkCSS }}<link rel="stylesheet" href="{{ $darkCSS.RelPermalink }}">{{ end }}

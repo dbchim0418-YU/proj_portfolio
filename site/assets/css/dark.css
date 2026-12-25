@@ -1,0 +1,29 @@
+/* 다크 모드 색. html에 data-theme="dark"가 붙으면 적용됩니다.
+   처음 방문하면 기기 설정(밝게/어둡게)을 따르고, 메뉴의 버튼으로 바꾸면 그 선택을 기억합니다 (assets/js/theme.js) */
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  --background: 222 47% 7%;
+  --foreground: 214 32% 91%;
+
+  --card: 222 38% 11%;
+  --card-foreground: 214 32% 91%;
+  --card-border: 220 24% 20%;
+
+  --popover: 222 38% 11%;
+  --popover-foreground: 214 32% 91%;
+
+  /* 밝은 바탕의 남색 대신, 어두운 바탕에서 잘 보이는 밝은 파랑을 강조색으로 사용 */
+  --primary: 213 94% 78%;
+  --primary-foreground: 222 47% 11%;
+
+  --secondary: 222 30% 16%;
+  --secondary-foreground: 214 32% 91%;
+
+  --muted: 222 30% 16%;
+  --muted-foreground: 218 16% 68%;
+
+  --border: 220 24% 20%;
+  --input: 220 24% 20%;
+  --ring: 213 94% 78%;
+}
