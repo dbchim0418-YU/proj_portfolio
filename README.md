@@ -14,7 +14,13 @@
 | --- | --- |
 | ![데스크톱 1440px 첫 화면](docs/screenshots/desktop-1440.png) | ![모바일 390px 첫 화면](docs/screenshots/mobile-390.png) |
 
-2026-11-04 15:28 KST, Microsoft Edge 156 개발자 도구의 반응형 모드로 공개 사이트를 캡처했습니다. 동작 확인 결과는 [docs/VERIFICATION.md](docs/VERIFICATION.md)에 정리했습니다.
+2026-11-04 15:28 KST, Microsoft Edge 156 개발자 도구의 반응형 모드로 공개 사이트를 캡처했습니다.
+
+| 다크 모드 데스크톱 | 다크 모드 모바일 |
+| --- | --- |
+| ![다크 모드 데스크톱 1440px 첫 화면](docs/screenshots/desktop-1440-dark.png) | ![다크 모드 모바일 390px 첫 화면](docs/screenshots/mobile-390-dark.png) |
+
+다크 모드 화면은 2026-12-26 KST, 같은 사이트를 빌드해 Chromium에서 기기 설정을 '어둡게'로 두고 캡처했습니다. 동작 확인 결과는 [docs/VERIFICATION.md](docs/VERIFICATION.md)에 정리했습니다.
 
 ## 사용 도구와 버전
 
