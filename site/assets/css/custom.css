@@ -27,11 +27,22 @@
   src: url('../fonts/pretendard/Pretendard-Bold.subset.woff2') format('woff2');
 }
 
-/* 영문은 테마 글꼴을 유지하고, 테마 글꼴에 없는 한글은 Pretendard로 표시 */
+/* 영문 본문 글꼴 Inter (가변 글꼴, 라틴 문자만). 외부 Google Fonts 대신 사이트 안에서 불러옴
+   파일과 라이선스: static/fonts/inter/ */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('../fonts/inter/Inter-latin-wght.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* 영문은 Inter, Inter에 없는 한글은 Pretendard로 표시 */
 :root {
   --font-sans: 'Inter', 'Pretendard', system-ui, -apple-system, sans-serif;
   /* 제목은 Pretendard를 먼저 써서 한글 제목 속 영문, 숫자(예: 5G/6G)가 세리프 글꼴로 섞여 보이지 않게 함 */
-  --font-display: 'Pretendard', 'Playfair Display', serif;
+  --font-display: 'Pretendard', system-ui, -apple-system, sans-serif;
 }
 
 /* 한글 이름은 기울임 글꼴이 없어 억지로 눕혀지므로 기울임 해제 */
