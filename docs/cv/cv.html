@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>유채민 이력서</title>
+<!--
+  이력서 원본입니다. 이 파일을 고친 뒤 PDF로 다시 만들어
+  site/static/files/cv-yu-chaemin.pdf 를 바꿔 넣습니다.
+  만드는 방법: 브라우저(Edge, Chrome)로 열기 → Ctrl + P → 대상 'PDF로 저장',
+  용지 A4, 여백 '없음', '배경 그래픽' 켜기 → 저장
+  글꼴은 사이트에 들어 있는 Pretendard를 그대로 씁니다.
+-->
+<style>
+  @font-face { font-family: 'Pretendard'; font-weight: 400; src: url('../../site/static/fonts/pretendard/Pretendard-Regular.subset.woff2') format('woff2'); }
+  @font-face { font-family: 'Pretendard'; font-weight: 600; src: url('../../site/static/fonts/pretendard/Pretendard-SemiBold.subset.woff2') format('woff2'); }
+  @font-face { font-family: 'Pretendard'; font-weight: 700; src: url('../../site/static/fonts/pretendard/Pretendard-Bold.subset.woff2') format('woff2'); }
+  @page { size: A4; margin: 0; }
+  :root { --navy: #1e2a44; --accent: #2563eb; --ink: #1f2937; --muted: #5b6474; --line: #d7dce5; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; }
+  body { font-family: 'Pretendard', system-ui, sans-serif; color: var(--ink); font-size: 9.4pt; line-height: 1.52; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 297mm; padding: 12mm 15mm 8mm; overflow: hidden; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.5px solid var(--navy); padding-bottom: 4mm; }
+  h1 { margin: 0; font-size: 22pt; font-weight: 700; color: var(--navy); letter-spacing: 0.02em; }
+  .field { margin: 1.5mm 0 0; font-size: 10.5pt; font-weight: 600; color: var(--accent); }
+  .tagline { margin: 1mm 0 0; color: var(--muted); }
+  .links { text-align: right; font-size: 8.8pt; color: var(--muted); line-height: 1.7; }
+  .links a { color: var(--ink); text-decoration: none; }
+  .links b { font-weight: 600; color: var(--navy); margin-right: 2.5mm; }
+  section { margin-top: 4.5mm; }
+  h2 { margin: 0 0 2mm; font-size: 10.5pt; font-weight: 700; color: var(--navy); display: flex; align-items: center; gap: 2.5mm; }
+  h2::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+  .item { display: grid; grid-template-columns: 28mm 1fr; column-gap: 4mm; margin-bottom: 2.4mm; }
+  .when { color: var(--muted); font-size: 8.8pt; padding-top: 0.4mm; }
+  .what h3 { margin: 0; font-size: 9.6pt; font-weight: 700; }
+  .what .sub { margin: 0.3mm 0 1mm; color: var(--muted); font-size: 8.9pt; }
+  .what .title-en { margin: 0 0 1mm; font-size: 8.9pt; font-style: italic; color: var(--ink); }
+  ul { margin: 0; padding-left: 4.2mm; }
+  li { margin: 0.3mm 0; }
+  li::marker { color: var(--accent); }
+  .num { font-weight: 600; color: var(--navy); }
+  .skills { display: grid; grid-template-columns: 28mm 1fr; column-gap: 4mm; row-gap: 1.2mm; }
+  .skills dt { font-weight: 600; color: var(--navy); }
+  .skills dd { margin: 0; }
+  footer { margin-top: 4mm; font-size: 7.8pt; color: var(--muted); text-align: right; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div>
+      <h1>유채민</h1>
+      <p class="field">Network &amp; Wireless Communication</p>
+      <p class="tagline">무선 네트워크의 자원 스케줄링을 연구하는 학부연구생입니다.</p>
+    </div>
+    <div class="links">
+      <div><b>이메일</b><a href="mailto:dbchim0418@gmail.com">dbchim0418@gmail.com</a></div>
+      <div><b>포트폴리오</b><a href="https://dbchim0418-yu.github.io/proj_portfolio/">dbchim0418-yu.github.io/proj_portfolio</a></div>
+      <div><b>GitHub</b><a href="https://github.com/dbchim0418-YU">github.com/dbchim0418-YU</a></div>
+    </div>
+  </header>
+
+  <section>
+    <h2>학력</h2>
+    <div class="item">
+      <div class="when">2024.03 ~ 현재</div>
+      <div class="what"><h3>전북대학교 컴퓨터인공지능학부 재학</h3></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>연구 경험</h2>
+    <div class="item">
+      <div class="when">2026.07 ~ 현재</div>
+      <div class="what">
+        <h3>5G NR MAC 스케줄러 연구</h3>
+        <p class="sub">NEXT Lab (네트워크 분야 학부연구실), 학부연구생</p>
+        <ul>
+          <li>ns-3 5G-LENA에서 Lyapunov 기반(DPPA) MAC 스케줄러 논문 결과를 재현하고, 단말 내 다중 플로우 환경으로 확장</li>
+          <li>VR, 클라우드 게이밍 단말마다 영상과 음성 베어러를 분리하고 흐름별 5QI, GFBR을 설정 (C++, Ubuntu)</li>
+          <li>40~60MHz에서 영상이 보장 속도를 못 채우는 원인을 LC 간 용량 분배에서 찾아 버퍼 기반 재분배로 수정,
+              40MHz 기준 VR 영상 처리량 <span class="num">26.4 → 44.2Mbps</span>, 빈 전송 블록 비율 <span class="num">43% → 0.1%</span></li>
+          <li>논문 정리와 진행 상황을 연구실 세미나에서 정기적으로 발표, 다음 단계로 LC 단위 DPPA 설계 중</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>학술 발표</h2>
+    <div class="item">
+      <div class="when">2026.11.10</div>
+      <div class="what">
+        <h3>전북대학교 BK21 대학원주간(JIANT-WEEK) 포스터 발표, 1저자</h3>
+        <p class="title-en">Toward Flow-Aware MAC Scheduling for Next-Generation Wireless Networks: Multi-Flow QoS Evaluation for XR Services Using ns-3 5G-LENA</p>
+        <ul>
+          <li>대학원생 중심 포스터 세션에 학부생으로 참여, 시나리오 설계부터 시뮬레이션, 포스터 제작, 현장 발표까지 직접 수행</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>프로젝트</h2>
+    <div class="item">
+      <div class="when">2026.11 ~ 12</div>
+      <div class="what">
+        <h3>Pick &amp; Keep, AI 분류 기반 선택적 사진 클라우드 백업</h3>
+        <p class="sub">클라우드컴퓨팅 기말 팀 프로젝트 (2인), AI 분류, 비동기 처리, 웹 화면 담당, AWS, Python(Flask)</p>
+        <ul>
+          <li>Rekognition 사진 분류와 스크린샷 판별 규칙 설계, 분류 정확도 <span class="num">66% → 78%</span>, 스크린샷 자동 판별 오분류 <span class="num">0장</span></li>
+          <li>SQS 큐와 워커로 업로드와 분류를 분리해 20장 분류 시간 <span class="num">21.6초 → 7.8초</span>, SHA-256 캐시로 재업로드 시 AI 호출 0회</li>
+        </ul>
+      </div>
+    </div>
+    <div class="item">
+      <div class="when">2026.11 ~ 12</div>
+      <div class="what">
+        <h3>응급실 판독 불일치 관리 PACS</h3>
+        <p class="sub">초급프로젝트 기말 팀 프로젝트 (3인), 로그인, DB, 영상 저장, 배포 담당, Streamlit, Firebase</p>
+        <ul>
+          <li>Firebase 로그인과 역할별 권한, DICOM 메타데이터 기반 흉부 X-ray 입력 검사, 파일과 DB 저장 실패 처리 구현</li>
+          <li>서버 AI 추론 시간(약 10.8초)을 직접 측정해 결과 저장 구조의 근거 마련, 테스트 <span class="num">507개</span> 통과 버전을 JCloud에 배포</li>
+        </ul>
+      </div>
+    </div>
+    <div class="item">
+      <div class="when">2026년 1학기</div>
+      <div class="what">
+        <h3>Connect6(육목) AI 에이전트</h3>
+        <p class="sub">인공지능 수업 과제 (개인), Python</p>
+        <ul>
+          <li>Minimax의 시간 초과 문제를 후보 6개 조합 평가로 바꿔 응답 시간 약 <span class="num">200ms</span>, 기본 벤치마크 <span class="num">8전 8승</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>기술</h2>
+    <dl class="skills">
+      <dt>언어</dt><dd>C++ (ns-3 스케줄러 코드 분석과 수정), Python (Flask, Streamlit, AI 에이전트)</dd>
+      <dt>클라우드, 도구</dt><dd>AWS (EC2, S3, Rekognition, SQS, SNS), Firebase, ns-3 5G-LENA, Linux (Ubuntu), Git, GitHub Actions</dd>
+      <dt>분야 지식</dt><dd>5G NR MAC 스케줄링, QoS (5QI, GFBR), 베어러와 논리 채널 구조, Lyapunov 최적화</dd>
+      <dt>관심 분야</dt><dd>O-RAN xApp 기반 AI 무선 자원 제어, 6G, 위성 통신</dd>
+    </dl>
+  </section>
+
+  <footer>2026년 12월 기준</footer>
+</div>
+</body>
+</html>
