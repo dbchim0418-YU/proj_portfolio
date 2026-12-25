@@ -16,5 +16,7 @@
   {{ $nav := resources.Get "js/nav.js" }}
   {{ if $scrollReveal }}<script defer src="{{ $scrollReveal.RelPermalink }}"></script>{{ end }}
   {{ if $nav }}<script defer src="{{ $nav.RelPermalink }}"></script>{{ end }}
+  {{ $theme := resources.Get "js/theme.js" }}
+  {{ if $theme }}<script defer src="{{ $theme.RelPermalink }}"></script>{{ end }}
 </body>
 </html>
