@@ -41,8 +41,9 @@ proj_portfolio/
 │  ├─ data/                      # 연구 활동, 기술, 학력 내용 (YAML)
 │  ├─ layouts/                   # 테마 템플릿을 덮어쓴 파일 (한국어화, 기능 수정)
 │  ├─ assets/                    # 사이트 전용 CSS, JS
-│  ├─ static/                    # 아바타, 포스터 이미지, Pretendard와 Inter 글꼴
+│  ├─ static/                    # 아바타, 포스터 이미지, 이력서 PDF, Pretendard와 Inter 글꼴
 │  └─ themes/template/           # Kiyomi Portfolio 테마 원본 (수정하지 않음)
+├─ docs/                         # 동작 확인 기록, 스크린샷, 이력서 원본(cv/cv.html)
 ├─ prepare_github_pages.py       # 수업 제공 준비 스크립트
 └─ (그 밖의 폴더)                 # 테마 ZIP을 풀었을 때 있던 원본 파일
 ```
@@ -81,6 +82,7 @@ proj_portfolio/
 | 색, 글꼴, 간격 같은 스타일 | `site/assets/css/custom.css` |
 | 메뉴 이동, 뒤로 가기, 모바일 메뉴 동작 | `site/assets/js/nav.js` |
 | 아바타 그림, 글꼴 파일 | `site/static/images/`, `site/static/fonts/` |
+| 이력서 PDF | `docs/cv/cv.html`을 고친 뒤 브라우저에서 PDF로 저장해 `site/static/files/cv-yu-chaemin.pdf`를 교체 (방법은 파일 맨 위 주석 참고) |
 
 `site/themes/template/` 안의 테마 원본은 직접 고치지 않습니다. 바꾸고 싶은 템플릿은 같은 경로로 `site/layouts/`에 복사해서 고치면 Hugo가 복사본을 우선 사용합니다.
 
@@ -107,6 +109,7 @@ proj_portfolio/
 | Inter 4 글꼴 (가변, 라틴 문자) | 영문 본문 (`site/static/fonts/inter/`, 사이트 안에서 불러옴) | 외부 자료 | https://github.com/rsms/inter (Fontsource 배포본 5.3.2) | SIL Open Font License 1.1. 원문은 [LICENSE.txt](site/static/fonts/inter/LICENSE.txt) |
 | 준비 스크립트 `prepare_github_pages.py`, `.github/` | 배포 준비와 GitHub Actions 빌드 | 수업 제공 자료 | 2026학년도 초급프로젝트 | 수업 안내에 따름 |
 | 포스터 미리보기 `poster-jiant-week.jpg` | 연구 활동의 포스터 발표 카드 | 직접 제작 (본인이 만든 포스터를 이미지로 변환) | 이 저장소 | 지도교수와 공동 표기, 별도 조건 없음 |
+| 이력서 `cv-yu-chaemin.pdf`, 원본 `docs/cv/cv.html` | 첫 화면 '이력서 PDF' 버튼 | 직접 작성 (AI 도구로 구성, 문장 다듬기) | 이 저장소 | 별도 조건 없음 |
 | 아바타 그림 `avatar.svg` | 첫 화면 프로필 이미지, 파비콘 | 직접 제작 (AI 도구로 SVG 작성 후 본인이 선택, 수정) | 이 저장소 | 별도 조건 없음 |
 | 소개, 연구 활동, 기술 문구 | `site/content/`, `site/data/` | 직접 작성 (AI 도구로 문장 다듬기) | 이 저장소 | 별도 조건 없음 |
 | `site/assets/css/custom.css`, 404 페이지 | 사이트 전용 스타일, 오류 페이지 | 직접 작성 (AI 도구 보조) | 이 저장소 | 별도 조건 없음 |
