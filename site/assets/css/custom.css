@@ -206,3 +206,29 @@ footer a:focus-visible,
 .skip-link:focus {
   top: 1rem;
 }
+
+/* 연구 활동 카드 안의 포스터 미리보기: 카드 폭에 맞추되 너무 커지지 않게 제한 */
+.exp-figure {
+  margin: 0 0 1.25rem;
+}
+.exp-figure a {
+  display: block;
+  max-width: 22rem;
+  border: 1px solid hsl(var(--border));
+  border-radius: 0.5rem;
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+}
+.exp-figure a:hover {
+  box-shadow: 0 8px 24px hsl(var(--foreground) / 0.12);
+}
+.exp-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.exp-figure figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  color: hsl(var(--muted-foreground));
+}

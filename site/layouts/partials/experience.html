@@ -43,6 +43,15 @@
                   </ul>
                   {{ end }}
 
+                  {{ with $exp.image }}
+                  <figure class="exp-figure">
+                    <a href="{{ .src | relURL }}" target="_blank" rel="noopener" aria-label="{{ .caption }} 크게 보기 (새 탭에서 열림)">
+                      <img src="{{ .src | relURL }}" alt="{{ .alt }}" loading="lazy" decoding="async" width="1100" height="1555">
+                    </a>
+                    {{ with .caption }}<figcaption>{{ . }}, 누르면 크게 볼 수 있습니다.</figcaption>{{ end }}
+                  </figure>
+                  {{ end }}
+
                   {{ with $exp.details }}
                   <div class="exp-details">
                     {{ range . }}
