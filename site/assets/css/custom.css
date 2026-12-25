@@ -259,3 +259,46 @@ footer a:focus-visible,
   background-color: hsl(var(--primary) / 0.08);
   border: 1px solid hsl(var(--primary) / 0.2);
 }
+
+/* 사진 확대 창: 화면을 어둡게 덮고 이미지를 화면 안에 맞춰 표시 */
+.lightbox {
+  width: min(96vw, 1100px);
+  max-width: none;
+  max-height: 96vh;
+  padding: 3.25rem 0.75rem 0.75rem;
+  border: 0;
+  border-radius: 0.75rem;
+  background: hsl(var(--card));
+  color: hsl(var(--foreground));
+  overflow: auto;
+}
+.lightbox::backdrop {
+  background: rgba(5, 10, 20, 0.85);
+}
+.lightbox img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.375rem;
+}
+/* 이미지를 아래로 내려 봐도 닫기 버튼이 항상 보이도록 화면 기준으로 고정 */
+.lightbox-close {
+  position: fixed;
+  top: calc(2vh + 0.625rem);
+  right: calc((100vw - min(96vw, 1100px)) / 2 + 0.75rem);
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.375rem 0.875rem 0.375rem 0.625rem;
+  border: 1px solid hsl(var(--border));
+  border-radius: 9999px;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.lightbox-close:hover {
+  background: hsl(var(--muted));
+}
