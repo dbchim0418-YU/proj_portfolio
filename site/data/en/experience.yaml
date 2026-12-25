@@ -103,3 +103,15 @@
       text: "After splitting video and audio into separate bearers, video throughput at 40–60 MHz fell far below its guaranteed rate (45 Mbps for VR). I traced the cause to the default round-robin LC allocation, which does not pass unused transport block capacity from the audio LC to the video LC, and changed it to redistribute unused capacity based on LC buffer occupancy."
     - heading: "Results"
       text: "At 40 MHz, VR video throughput improved from 26.4 Mbps to 44.2 Mbps and the share of unused transport block bytes dropped from 43% to 0.1%, while audio still met its guaranteed rate (0.6 Mbps). I did not receive an award, but answering judges' and visitors' questions helped me state the limits of the work and the next steps more clearly."
+
+- id: "connect6-ai"
+  company: "Connect6 AI Agent"
+  title: "Artificial Intelligence course assignment (individual)"
+  period: "Spring 2026"
+  status: "Completed"
+  context: "A Python game AI for Connect6, where each player places two stones per turn"
+  tags: ["Python", "Heuristic search", "Game AI"]
+  bullets: []
+  details:
+    - heading: "Summary"
+      text: "I built a Python agent that combines rules for immediate wins and blocks with heuristic scoring. My first Minimax approach timed out on the server, so I switched to evaluating two-stone combinations among the top 6 candidates, which cut the response time to about 200 ms and won all 8 games in the basic benchmark."
