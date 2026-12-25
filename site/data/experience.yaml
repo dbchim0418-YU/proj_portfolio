@@ -33,6 +33,7 @@
   period: "2026년 11월 ~ 12월"
   status: "완료"
   context: "사진을 여러 장 올리면 Amazon Rekognition이 강아지, 음식, 풍경, 스크린샷처럼 묶어 주고, 사용자는 묶음마다 '평생 보관, 보류, 저장 안 함'만 고르는 AWS 기반 웹 서비스 (EC2, S3, Rekognition, SQS, SNS, Flask)"
+  tags: ["Python", "Flask", "AWS EC2", "S3", "Rekognition", "SQS", "SNS"]
   bullets: []
   details:
     - heading: "내 역할"
