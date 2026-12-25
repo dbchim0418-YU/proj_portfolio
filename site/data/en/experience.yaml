@@ -24,6 +24,59 @@
     - heading: "What I learned and next steps"
       text: "Running the scheduler taught me how 5G-LENA classifies packets with TFTs (traffic filters), maps them to bearers, and then to MAC logical channels (LCs). The experiments showed that UE-level scheduling alone cannot guarantee per-flow QoS, and that my redistribution fix only looks at buffer size, not QoS. Next, I am designing LC-level Lyapunov (DPPA) scheduling that reflects each LC's state and QoS, aiming to meet the guaranteed rate of every flow."
 
+- id: "pick-and-keep"
+  company: "Pick & Keep: Selective Photo Cloud Backup with AI Classification"
+  title: "Cloud Computing final team project (2 people), AI classification, asynchronous processing, web UI"
+  period: "Nov – Dec 2026"
+  status: "Completed"
+  context: "An AWS-based web service: when users upload photos, Amazon Rekognition groups them (dogs, food, scenery, screenshots, and so on), and users only choose 'keep forever, hold, or don't save' for each group (EC2, S3, Rekognition, SQS, SNS, Flask)"
+  tags: ["Python", "Flask", "AWS EC2", "S3", "Rekognition", "SQS", "SNS"]
+  bullets: []
+  details:
+    - heading: "My role"
+      text: "My teammate handled AWS infrastructure, the database and login. I took the following parts and merged them through 8 pull requests:"
+      items:
+        - "Photo upload, iPhone HEIC conversion and resizing, Rekognition analysis calls"
+        - "Rules for detecting screenshots and for sorting photos into 11 groups"
+        - "Analysis result cache, parallel upload and an SQS-based asynchronous classification worker"
+        - "Overall web UI design, photo search, presentation and final video editing"
+    - heading: "Problem and solution"
+      text: "Sending every screenshot to the AI would raise costs, so photos are first scored by camera data (EXIF), screen resolution and file type, and only unclear ones go through text detection. Photos landing in the wrong group because of a small person or bird in the background were fixed by accepting only the 'main subject' based on confidence and size. The UI freezing with many photos was solved by separating upload and classification with an SQS queue."
+    - heading: "Results"
+      items:
+        - "Classification accuracy 66% → 78%; all 17 automatically judged screenshots correct (0 normal photos misclassified)"
+        - "Time to classify the same 20 photos: 21.6 s → 7.8 s (about 2.8× faster)"
+        - "Re-uploading the same photo makes 0 Rekognition calls thanks to a SHA-256 cache"
+        - "Mapped 161 Korean words to 272 English labels, so users can search photos by words like 'sea' or 'dog' without calling the AI again"
+    - heading: "Link"
+      text: "[GitHub repository (cheolu1025/Pick-and-Keep)](https://github.com/cheolu1025/Pick-and-Keep)"
+
+- id: "er-discrepancy-pacs"
+  company: "ER Reading Discrepancy Management PACS"
+  title: "Beginner Project final team project (3 people), login, database, image storage, deployment"
+  period: "Nov – Dec 2026"
+  status: "Completed"
+  context: "An educational web PACS that automatically detects when an emergency physician's night-time preliminary reading differs from the next day's final reading, and tracks whether the patient was called back (Streamlit, Firebase, JCloud)"
+  tags: ["Python", "Streamlit", "Firebase", "pydicom", "JCloud", "pytest"]
+  bullets: []
+  details:
+    - heading: "My role"
+      text: "My teammates handled image processing and the reading workflow. I built the foundation of the service and merged it through 15 pull requests:"
+      items:
+        - "Firebase login and role-based permissions (roles are checked again inside save functions, not only in the UI)"
+        - "Case and image storage and DICOM input (accepting only chest X-rays based on metadata, duplicate checks, removing the file if the database write fails)"
+        - "Image viewer and shared UI design"
+        - "Deployment to a JCloud server (systemd), measuring AI inference time on the server, editing the demo video"
+    - heading: "Problem and solution"
+      text: "I measured that the AI pneumothorax model, which took 0.2 s on a development PC, took about 10.8 s per image on the deployment server (2 cores, no GPU). A faster model dropped performance (AUC) from 0.896 to 0.772, so this measurement became the basis for keeping the model and computing each image only once and storing the result. The default PyTorch install also pulled GPU packages that exceeded the server's disk, which I solved with a CPU-only install."
+    - heading: "Results"
+      items:
+        - "Deployed a version that passed all 507 automated tests (105 in my area)"
+        - "Missed discrepancies in a simulated workflow comparison: 2 → 0"
+        - "Collaborated through issue → branch → PR → review approval → merge; my review found a loophole in the grading rules and led to a rule change"
+    - heading: "Link"
+      text: "[GitHub repository (dbchim0418-YU/er-discrepancy-pacs)](https://github.com/dbchim0418-YU/er-discrepancy-pacs)"
+
 - id: "poster-jiant-week"
   company: "BK21 Graduate Week (JIANT-WEEK) Poster Presentation"
   title: "Jeonbuk National University BK21 academic poster session, presenter (first author)"
